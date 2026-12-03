@@ -1,0 +1,8 @@
+{
+  "appId": "com.strawhat.aerotoria",
+  "appName": "ONE PIECE",
+  "webDir": "www",
+  "android": {
+    "backgroundColor": "#060913"
+  }
+}
