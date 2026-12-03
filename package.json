@@ -1,0 +1,10 @@
+{
+  "name": "onepiece-aerotoria",
+  "version": "1.0.0",
+  "description": "ONE PIECE 2D Action RPG",
+  "dependencies": {
+    "@capacitor/android": "^6.0.0",
+    "@capacitor/cli": "^6.0.0",
+    "@capacitor/core": "^6.0.0"
+  }
+}
